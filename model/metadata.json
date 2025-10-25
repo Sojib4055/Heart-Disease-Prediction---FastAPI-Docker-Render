@@ -1,0 +1,25 @@
+{
+  "model_name": "HistGradientBoostingClassifier",
+  "feature_order": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "sklearn_version": "1.5.2",
+  "trained_at": 1761374004,
+  "holdout_accuracy": 0.9853658536585366,
+  "holdout_auc": 0.9918095238095239,
+  "holdout_precision": 1.0,
+  "holdout_recall": 0.9714285714285714,
+  "holdout_f1": 0.9855072463768116
+}
